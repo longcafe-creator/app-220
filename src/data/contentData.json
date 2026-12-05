@@ -1,0 +1,626 @@
+{
+  "brand": {
+    "name": "VietinBank",
+    "tagline": "Nâng giá trị cuộc sống",
+    "portalTitle": "Trợ lý tương tác tại quầy giao dịch",
+    "logoUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/Logo%20VietinBank.png",
+    "hotline": "1900 558 868",
+    "copyright": "© 2026 Ngân hàng TMCP Công Thương Việt Nam (VietinBank). Dịch vụ hỗ trợ khách hàng tại quầy."
+  },
+  "navigation": [
+    { "id": "home", "label": "Menu chính", "shortLabel": "Trang chủ" },
+    { "id": "faq", "label": "Giải đáp thắc mắc", "shortLabel": "Giải đáp" },
+    { "id": "ipay", "label": "Tải App iPay", "shortLabel": "Tải iPay" },
+    { "id": "game", "label": "Thử thách Game", "shortLabel": "Mini Game" },
+    { "id": "savings", "label": "Tính lãi tiền gửi", "shortLabel": "Lãi gửi" },
+    { "id": "loan", "label": "Lịch trả nợ vay", "shortLabel": "Trả nợ vay" },
+    { "id": "products", "label": "Sản phẩm nổi bật", "shortLabel": "Sản phẩm" },
+    { "id": "branches", "label": "Điểm giao dịch", "shortLabel": "Chi nhánh" }
+  ],
+  "home": {
+    "heroTitle": "Kính chào Quý khách đến với quầy giao dịch VietinBank",
+    "heroSubtitle": "Chủ động tra cứu hướng dẫn thao tác trên VietinBank iPay, ước tính lãi tiền gửi, lập lịch trả nợ khoản vay hoặc thư giãn với mini game nhận quà trong lúc chờ đến lượt.",
+    "quickGuideLabel": "Chọn dịch vụ Quý khách đang quan tâm bên dưới",
+    "features": [
+      {
+        "id": "faq",
+        "title": "Giải đáp thắc mắc khách hàng",
+        "description": "Hướng dẫn trực quan từng bước: quên mật khẩu iPay, đóng thẻ, xác thực CCCD gắn chip, sinh trắc học, nộp thuế điện tử và đặt lịch hẹn.",
+        "actionLabel": "Xem hướng dẫn",
+        "highlighted": false
+      },
+      {
+        "id": "ipay",
+        "title": "Tải App VietinBank iPay",
+        "description": "Quét mã QR hoặc mở nhanh liên kết tải ứng dụng VietinBank iPay chính thức trên App Store (iPhone) và Google Play (Android).",
+        "actionLabel": "Tải ứng dụng",
+        "highlighted": false
+      },
+      {
+        "id": "game",
+        "title": "Thử thách Game",
+        "description": "Chơi ngay mini game \"Chờ vui – Chơi hay – Nhận quà liền tay\". Vượt qua 20 thử thách để nhận mã voucher 2 lít xăng.",
+        "actionLabel": "Chơi ngay",
+        "highlighted": false
+      },
+      {
+        "id": "savings",
+        "title": "Tính lãi tiền gửi",
+        "description": "Công cụ ước tính tiền lãi và tổng số tiền nhận được cho sản phẩm tiền gửi thông thường trả lãi sau theo kỳ hạn.",
+        "actionLabel": "Tính lãi ngay",
+        "highlighted": false
+      },
+      {
+        "id": "loan",
+        "title": "Lịch trả nợ khoản vay",
+        "description": "Nhập số tiền vay, thời gian, chu kỳ trả nợ và ngày giải ngân để xem chi tiết bảng lịch trả nợ theo dư nợ giảm dần.",
+        "actionLabel": "Lập bảng tính",
+        "highlighted": false
+      },
+      {
+        "id": "products",
+        "title": "Sản phẩm dịch vụ nổi bật",
+        "description": "Khám phá các sản phẩm, ưu đãi và tiện ích VietinBank đang được giới thiệu tại chi nhánh.",
+        "actionLabel": "Xem ngay",
+        "badgeLabel": "Nổi bật",
+        "highlighted": true
+      },
+      {
+        "id": "branches",
+        "title": "Điểm giao dịch",
+        "description": "Tra cứu danh sách chi nhánh và phòng giao dịch VietinBank kèm địa chỉ, bản đồ Google Maps, hotline và giờ làm việc.",
+        "actionLabel": "Tra cứu điểm",
+        "highlighted": false
+      }
+    ]
+  },
+  "faq": {
+    "title": "Giải đáp thắc mắc khách hàng",
+    "questionPrompt": "Anh/chị đang gặp khó khăn với nội dung nào?",
+    "subtitle": "Chọn một chủ đề bên dưới để xem hướng dẫn chi tiết từng bước kèm hình ảnh minh họa và video hướng dẫn.",
+    "videoButtonLabel": "Xem video hướng dẫn trên YouTube",
+    "satisfactionPrompt": "Quý khách đã thực hiện ổn chưa?",
+    "yesLabel": "Đã ổn, quay lại menu chính",
+    "noLabel": "Chưa ổn, tôi cần hỗ trợ thêm",
+    "backToMenuLabel": "Quay lại menu chính",
+    "endSessionLabel": "Kết thúc cuộc trò chuyện",
+    "notResolvedMessage": "Cảm ơn Quý khách đã phản hồi. Quý khách có thể liên hệ Chuyên viên tư vấn LongCafe – số điện thoại: xxx.874.xxx để hỗ trợ trực tiếp. Em sẽ cố gắng cải thiện để phục vụ Quý khách tốt hơn!",
+    "endSessionMessage": "Cảm ơn Quý khách đã sử dụng dịch vụ của VietinBank. Chúc Quý khách một ngày tốt lành!",
+    "guides": [
+      {
+        "id": "forgot-password",
+        "title": "Hướng dẫn quên mật khẩu Ipay",
+        "shortDesc": "Khôi phục mật khẩu đăng nhập qua SMS OTP và xác thực khuôn mặt trong 6 bước.",
+        "videoUrl": "https://www.youtube.com/watch?v=86r0pxPOzbs",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "text": "Ở màn hình đăng nhập, chọn Quên mật khẩu.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/1.1.png"
+          },
+          {
+            "stepNumber": 2,
+            "text": "Nhập tên đăng nhập và số điện thoại đăng ký sau đó bấm “Tiếp tục”.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/1.2.png"
+          },
+          {
+            "stepNumber": 3,
+            "text": "Nhập mã OTP được gửi về tin nhắn SMS, sau đó bấm Tiếp tục.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/1.3.png"
+          },
+          {
+            "stepNumber": 4,
+            "text": "Xác thực khuôn mặt theo yêu cầu. Sau khi hoàn thành Ipay sẽ gửi mật khẩu mới về tin nhắn (SMS). Bấm đăng nhập Ipay để tiếp tục.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/1.4.png"
+          },
+          {
+            "stepNumber": 5,
+            "text": "Nhập mật khẩu theo yêu cầu — Mật khẩu hiện tại: Nhập theo mật khẩu được gửi về tin nhắn (SMS). Mật khẩu mới: Là mật khẩu mà khách hàng cần đổi. Sau đó bấm Tiếp tục.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/1.5.png"
+          },
+          {
+            "stepNumber": 6,
+            "text": "Thực hiện quét khuôn mặt để xác nhận đổi mật khẩu thành công.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/1.6.png"
+          }
+        ]
+      },
+      {
+        "id": "close-card",
+        "title": "Hướng dẫn đóng thẻ",
+        "shortDesc": "Thao tác đóng thẻ ngân hàng an toàn ngay trên ứng dụng VietinBank iPay.",
+        "videoUrl": "https://www.youtube.com/watch?v=acdT3KxET40",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "text": "Đăng nhập vào App VietinBank Ipay.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/2.1.png"
+          },
+          {
+            "stepNumber": 2,
+            "text": "Vào mục danh sách thẻ.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/2.2.png"
+          },
+          {
+            "stepNumber": 3,
+            "text": "Xem đúng thẻ cần đóng, bấm vào phần xem thêm.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/2.3.png"
+          },
+          {
+            "stepNumber": 4,
+            "text": "Chọn đóng thẻ.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/2.4.png"
+          },
+          {
+            "stepNumber": 5,
+            "text": "Nhập mã OTP.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/2.5.png"
+          },
+          {
+            "stepNumber": 6,
+            "text": "Xác nhận OTP để hoàn tất đóng thẻ.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/Anh-CN3/main/2.6.png"
+          }
+        ]
+      },
+      {
+        "id": "biometric-cccd",
+        "title": "Xác thực CCCD gắn chip & Cập nhật sinh trắc học",
+        "shortDesc": "Hướng dẫn chụp CCCD gắn chip, quét khuôn mặt và đọc NFC trên điện thoại.",
+        "videoUrl": "https://www.youtube.com/watch?v=9yYn3SbMT9A",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "text": "Đăng nhập VietinBank Ipay.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.1.png"
+          },
+          {
+            "stepNumber": 2,
+            "text": "Click vào “Bắt đầu chụp”.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.2.png"
+          },
+          {
+            "stepNumber": 3,
+            "text": "Chụp mặt trước căn cước công dân.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.3.png"
+          },
+          {
+            "stepNumber": 4,
+            "text": "Chụp mặt sau căn cước công dân.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.4.png"
+          },
+          {
+            "stepNumber": 5,
+            "text": "Click vào nút “Đã hiểu”.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.5.png"
+          },
+          {
+            "stepNumber": 6,
+            "text": "Đưa gương mặt vào khung hình.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.6.png"
+          },
+          {
+            "stepNumber": 7,
+            "text": "Đặt mặt trước CCCD ngay mặt sau điện thoại để đọc NFC.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.7.png"
+          },
+          {
+            "stepNumber": 8,
+            "text": "Bấm tiếp tục để hoàn tất xác thực CCCD gắn chip & cập nhật sinh trắc học.",
+            "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.8.png"
+          }
+        ]
+      },
+      {
+        "id": "e-tax",
+        "title": "Hướng dẫn nộp thuế điện tử trên VietinBank Ipay",
+        "shortDesc": "Tra cứu khoản thuế, thanh toán trực tuyến và nhận chứng từ nộp NSNN qua Email.",
+        "videoUrl": "https://www.youtube.com/watch?v=ASKGDLi1tGE",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "text": "Đăng nhập ứng dụng VietinBank Ipay.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.1.png"
+          },
+          {
+            "stepNumber": 2,
+            "text": "Chọn [Tất cả dịch vụ].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.2.jpg"
+          },
+          {
+            "stepNumber": 3,
+            "text": "Tại màn hình Tất cả dịch vụ. Chọn [Dịch vụ thanh toán].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.3.jpg"
+          },
+          {
+            "stepNumber": 4,
+            "text": "Chọn [Nộp thuế điện tử].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.4.jpg"
+          },
+          {
+            "stepNumber": 5,
+            "text": "Chọn [Nộp thuế].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.5.jpg"
+          },
+          {
+            "stepNumber": 6,
+            "text": "Tại màn hình Thuế nội địa, chọn droplist [Hình thức nộp thuế].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.6.jpg"
+          },
+          {
+            "stepNumber": 7,
+            "text": "Chọn [Tự kê khai] để nộp cho chính mình hoặc chọn [Nộp cho người khác]. Trường hợp chọn Truy vấn bằng Mã số thuế chính là số căn cước công dân.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.7.jpg"
+          },
+          {
+            "stepNumber": 8,
+            "text": "Nhấn button [Truy vấn].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.8.jpg"
+          },
+          {
+            "stepNumber": 9,
+            "text": "Màn hình hiển thị thông tin người nộp thuế và danh sách các khoản chưa nộp. Khách hàng chọn: [1. Tài khoản nguồn; 2. Thông tin người nộp thuế, người nộp thay].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.9.jpg"
+          },
+          {
+            "stepNumber": 10,
+            "text": "Kiểm tra [Danh sách các khoản chưa nộp].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.10.jpg"
+          },
+          {
+            "stepNumber": 11,
+            "text": "Kiểm tra [Thông tin người nộp thuế].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.11.jpg"
+          },
+          {
+            "stepNumber": 12,
+            "text": "Kiểm tra [Số tiền thuế] và [Các thông tin liên quan đến món thuế cần nộp].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.12.jpg"
+          },
+          {
+            "stepNumber": 13,
+            "text": "Kiểm tra thông tin và nhấn button [Nộp thuế].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.13.jpg"
+          },
+          {
+            "stepNumber": 14,
+            "text": "Nhập OTP SMS hoặc Soft OTP.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.14.jpg"
+          },
+          {
+            "stepNumber": 15,
+            "text": "Chọn [Xác nhận & Hoàn tất].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.15.jpg"
+          },
+          {
+            "stepNumber": 16,
+            "text": "Nhận chứng từ nộp NSNN. Chọn tab [Lịch sử nộp thuế].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.16.jpg"
+          },
+          {
+            "stepNumber": 17,
+            "text": "Chọn khoảng thời gian truy vấn >> Nhấn chọn [Áp dụng].",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.17.jpg"
+          },
+          {
+            "stepNumber": 18,
+            "text": "Chọn [Chi tiết] để xem toàn bộ thông tin, trạng thái của món thuế.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.18.jpg"
+          },
+          {
+            "stepNumber": 19,
+            "text": "Chọn button [Nhận chứng từ qua Email], có thể thay đổi Email nhận chứng từ.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.19.jpg"
+          },
+          {
+            "stepNumber": 20,
+            "text": "Truy cập Email đã đăng ký để nhận Giấy nộp tiền vào NSNN.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Nop-thue-dien-tu/6.20.jpg"
+          }
+        ]
+      },
+      {
+        "id": "book-appointment",
+        "title": "Hướng dẫn đặt lịch qua VietinBank Ipay",
+        "shortDesc": "Chủ động đặt lịch hẹn giao dịch tại phòng giao dịch gần nhất qua ứng dụng iPay.",
+        "videoUrl": "",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "text": "Truy cập ứng dụng VietinBank Ipay và click vào thanh tìm kiếm.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.1.jpg"
+          },
+          {
+            "stepNumber": 2,
+            "text": "Gõ “đặt lịch”.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.2.jpg"
+          },
+          {
+            "stepNumber": 3,
+            "text": "Chọn “Thêm mới lịch hẹn”.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.3.jpg"
+          },
+          {
+            "stepNumber": 4,
+            "text": "Click vào tab “Thông tin đặt lịch”.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.4.jpg"
+          },
+          {
+            "stepNumber": 5,
+            "text": "Chọn “Loại dịch vụ”.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.5.jpg"
+          },
+          {
+            "stepNumber": 6,
+            "text": "Chọn “Phòng giao dịch” và lựa chọn PGD gần bạn nhất.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.6.jpg"
+          },
+          {
+            "stepNumber": 7,
+            "text": "Chọn giờ và ngày.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.7.jpg"
+          },
+          {
+            "stepNumber": 8,
+            "text": "Nhìn lại ngày và giờ và điều chỉnh (nếu có).",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.8.jpg"
+          },
+          {
+            "stepNumber": 9,
+            "text": "Chốt ngày và giờ đặt lịch, và click “Xác nhận đặt lịch”.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.9.jpg"
+          },
+          {
+            "stepNumber": 10,
+            "text": "Lưu ảnh ngày đặt lịch.",
+            "image": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Giai-dap-thac-mac/Dat-lich/4.10.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  "ipayDownload": {
+    "title": "Tải ứng dụng VietinBank iPay",
+    "subtitle": "Ngân hàng số toàn diện dành cho khách hàng cá nhân — giao dịch 24/7, bảo mật sinh trắc học, tiết kiệm trực tuyến và đặt lịch hẹn tại quầy.",
+    "platforms": [
+      {
+        "id": "ios",
+        "name": "VietinBank iPay trên iPhone",
+        "storeName": "App Store (iOS)",
+        "url": "https://apps.apple.com/vn/app/vietinbank-ipay/id689963454?l=vi",
+        "buttonLabel": "Mở trên App Store",
+        "qrCaption": "Quét mã QR bằng Camera iPhone để cài đặt"
+      },
+      {
+        "id": "android",
+        "name": "VietinBank iPay trên điện thoại Android",
+        "storeName": "Google Play (Android)",
+        "url": "https://play.google.com/store/apps/details?id=com.vietinbank.ipay",
+        "buttonLabel": "Mở trên Google Play",
+        "qrCaption": "Quét mã QR bằng điện thoại Android để cài đặt"
+      }
+    ],
+    "highlights": [
+      "Chuyển tiền nhanh 24/7 miễn phí, thanh toán QR tiện lợi",
+      "Xác thực sinh trắc học NFC an toàn theo quy định NHNN",
+      "Mở sổ tiết kiệm online, nộp thuế điện tử và đặt lịch tại quầy"
+    ]
+  },
+  "game": {
+    "title": "Chờ vui – Chơi hay – Nhận quà liền tay",
+    "subtitle": "Vượt qua 20 thử thách để nhận voucher 2 lít xăng",
+    "instruction": "Chạm màn hình hoặc nhấn Space để bay",
+    "startButton": "Bắt đầu chơi",
+    "retryButton": "Chơi lại",
+    "homeButton": "Về màn hình chính",
+    "copyButton": "Sao chép mã",
+    "copiedMessage": "Đã sao chép mã nhận quà!",
+    "winTitle": "Chúc mừng!",
+    "winMessage": "Bạn đã vượt qua 20 thử thách và đủ điều kiện nhận voucher 2 lít xăng.",
+    "winInstruction": "Vui lòng chụp màn hình hoặc đưa mã này cho nhân viên để nhận quà.",
+    "loseMessage": "Chỉ còn một chút nữa thôi, hãy thử lại nhé!",
+    "voucherReward": "Voucher 2 lít xăng",
+    "brandName": "VietinBank",
+    "winScore": 20,
+    "encouragements": {
+      "under5": "Khởi động nhẹ nhàng!",
+      "from5to9": "Tốt lắm, tiếp tục nào!",
+      "from10to14": "Một nửa chặng đường rồi!",
+      "from15to19": "Sắp nhận quà rồi!",
+      "win": "Xuất sắc!"
+    }
+  },
+  "savings": {
+    "title": "Tính lãi tiền gửi",
+    "subtitle": "Công cụ tính lãi suất tiền gửi sản phẩm tiền gửi thông thường trả lãi sau",
+    "minAmount": 1000000,
+    "maxRate": 20,
+    "videoGuideTitle": "Video hướng dẫn gửi tiết kiệm trực tuyến",
+    "videoGuideUrl": "https://www.tiktok.com/@nguyentrangtkneu/video/7202579533806062875?is_from_webapp=1&sender_device=pc&web_id=7603681770291086866",
+    "errors": {
+      "invalidAmount": "Vui lòng nhập số tiền gửi hợp lệ.",
+      "belowMinAmount": "Số tiền gửi tối thiểu là 1.000.000 VND.",
+      "invalidTenor": "Vui lòng chọn kỳ hạn gửi.",
+      "invalidRate": "Vui lòng nhập lãi suất hợp lệ."
+    },
+    "tenors": [
+      { "months": 1, "label": "1 tháng", "suggestedRate": 1.7 },
+      { "months": 2, "label": "2 tháng", "suggestedRate": 1.7 },
+      { "months": 3, "label": "3 tháng", "suggestedRate": 2.0 },
+      { "months": 6, "label": "6 tháng", "suggestedRate": 3.0 },
+      { "months": 9, "label": "9 tháng", "suggestedRate": 3.0 },
+      { "months": 12, "label": "12 tháng", "suggestedRate": 4.7 },
+      { "months": 18, "label": "18 tháng", "suggestedRate": 4.7 },
+      { "months": 24, "label": "24 tháng", "suggestedRate": 4.8 },
+      { "months": 36, "label": "36 tháng", "suggestedRate": 4.8 }
+    ]
+  },
+  "loan": {
+    "title": "Lịch trả nợ khoản vay",
+    "subtitle": "Phương thức trả gốc đều, lãi tính trên dư nợ giảm dần — minh bạch gốc, lãi và ngày trả nợ từng kỳ.",
+    "cycles": [
+      { "id": "monthly", "label": "Hằng tháng", "periodsPerYear": 12, "monthsStep": 1 },
+      { "id": "quarterly", "label": "Hằng quý", "periodsPerYear": 4, "monthsStep": 3 },
+      { "id": "semiannual", "label": "6 tháng", "periodsPerYear": 2, "monthsStep": 6 },
+      { "id": "annual", "label": "Hằng năm", "periodsPerYear": 1, "monthsStep": 12 }
+    ],
+    "roundingOptions": [
+      { "id": "1", "label": "Làm tròn đến đơn vị đồng (1 đ)", "step": 1 },
+      { "id": "1000", "label": "Làm tròn đến 1.000 đồng", "step": 1000 }
+    ]
+  },
+  "products": {
+    "title": "Sản phẩm dịch vụ nổi bật",
+    "subtitle": "Khám phá các sản phẩm, ưu đãi và tiện ích VietinBank đang được giới thiệu tại chi nhánh.",
+    "categories": [
+      { "id": "all", "label": "Tất cả" },
+      { "id": "personal", "label": "Cá nhân" },
+      { "id": "household", "label": "Hộ kinh doanh" },
+      { "id": "corporate", "label": "Doanh nghiệp" },
+      { "id": "promo", "label": "Ưu đãi" },
+      { "id": "auction", "label": "Đấu giá tài sản" }
+    ],
+    "interestModalTitle": "Đăng ký tư vấn sản phẩm",
+    "interestMessage": "Cảm ơn Quý khách đã quan tâm đến sản phẩm/dịch vụ này. Quý khách vui lòng liên hệ cán bộ VietinBank tại quầy để được tư vấn chi tiết.",
+    "consultantInfo": "Hoặc liên hệ Chuyên viên tư vấn Trần Hoàng Trung – 0973.874.232.",
+    "consultantPhone": "0973874232",
+    "items": [
+      {
+        "id": "open-hkd-account",
+        "categoryId": "household",
+        "categoryName": "Dành cho hộ kinh doanh",
+        "title": "Mở tài khoản hộ kinh doanh",
+        "description": "Giải pháp tài khoản chuyên biệt giúp hộ kinh doanh quản lý dòng tiền bán hàng, tách bạch thu chi và nhận thanh toán QR nhanh chóng.",
+        "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/M%E1%BB%9F%20t%C3%A0i%20kho%E1%BA%A3n%20h%E1%BB%99%20kinh%20doanh.png"
+      },
+      {
+        "id": "tap-pos-withdraw",
+        "categoryId": "personal",
+        "categoryName": "Dành cho khách hàng cá nhân",
+        "title": "Chạm POS rút tiền",
+        "description": "Tiện ích chạm thẻ / thiết bị không tiếp xúc tại POS để rút tiền mặt nhanh gọn, an toàn ngay tại điểm giao dịch.",
+        "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/Ch%E1%BA%A1m%20POS%20r%C3%BAt%20ti%E1%BB%81n.png"
+      },
+      {
+        "id": "corporate-collection",
+        "categoryId": "corporate",
+        "categoryName": "Dành cho khách hàng doanh nghiệp",
+        "title": "Sản phẩm thu hộ KHDN",
+        "description": "Dịch vụ thu hộ tập trung, đối soát tự động theo thời gian thực dành cho doanh nghiệp nhiều điểm bán hoặc đại lý.",
+        "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/Thu%20h%E1%BB%99%20KHDN.png"
+      },
+      {
+        "id": "current-promotions",
+        "categoryId": "promo",
+        "categoryName": "Ưu đãi đang triển khai",
+        "title": "Chương trình ưu đãi tại chi nhánh",
+        "description": "Nhiều ưu đãi phí giao dịch, lãi suất tiền gửi và quà tặng mở thẻ đang được áp dụng trực tiếp tại quầy. Quý khách vui lòng bấm \"Tôi quan tâm\" để nhận thông tin mới nhất.",
+        "image": ""
+      },
+      {
+        "id": "collateral-auction",
+        "categoryId": "auction",
+        "categoryName": "Thông tin bán đấu giá tài sản bảo đảm",
+        "title": "Bán đấu giá tài sản bảo đảm",
+        "description": "Thông tin công khai về tài sản bảo đảm đang được VietinBank phát mãi, đấu giá minh bạch theo quy định pháp luật.",
+        "image": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/T%C3%A0i%20s%E1%BA%A3n%20b%E1%BA%A3o%20%C4%91%E1%BA%A3m%201.jpg"
+      }
+    ]
+  },
+  "branches": {
+    "title": "Điểm giao dịch VietinBank",
+    "subtitle": "Chọn chi nhánh trong hệ thống VietinBank để xem danh sách phòng giao dịch, địa chỉ, bản đồ Google Maps và số điện thoại liên hệ.",
+    "weekendNotice": "Thời gian giao dịch: Thứ 2 – Thứ 6 · Thứ 7 – Chủ nhật: Nghỉ giao dịch",
+    "totalBranchesNote": "Hệ thống 155 chi nhánh VietinBank trên toàn quốc",
+    "branchList": [
+      { "id": "binh-thuan", "name": "Bình Thuận", "hasData": true },
+      { "id": "bac-da-nang", "name": "Bắc Đà Nẵng", "hasData": false },
+      { "id": "hoi-an", "name": "Hội An", "hasData": false },
+      { "id": "tp-hcm", "name": "TP.HCM", "hasData": false },
+      { "id": "binh-duong", "name": "Bình Dương", "hasData": false },
+      { "id": "bac-ninh", "name": "Bắc Ninh", "hasData": false },
+      { "id": "nam-dinh", "name": "Nam Định", "hasData": false }
+    ],
+    "locationsByBranch": {
+      "binh-thuan": [
+        {
+          "stt": 1,
+          "branch": "Bình Thuận",
+          "name": "CN Bình Thuận",
+          "address": "Số 02 Nguyễn Tất Thành, Phường Phan Thiết, Lâm Đồng",
+          "phone": "0252.3828079",
+          "telHref": "tel:02523828079",
+          "image": "https://i.ibb.co/9kmsm0yP/Hoi-so-CN.jpg",
+          "mapsUrl": "https://maps.app.goo.gl/y2d4ERxWLFiSDs4LA",
+          "hours": "Sáng 7h15-11h45, Chiều 13h30-16h30"
+        },
+        {
+          "stt": 2,
+          "branch": "Bình Thuận",
+          "name": "PGD Đức Linh - CN Bình Thuận",
+          "address": "Số 212B đường Ba Tháng Hai, Xã Hoài Đức, Lâm Đồng",
+          "phone": "0252.3520280",
+          "telHref": "tel:02523520280",
+          "image": "https://i.ibb.co/B5m1dNqR/Duc-Linh.jpg",
+          "mapsUrl": "https://maps.app.goo.gl/3n9dh55bEUUfFL1F6",
+          "hours": "Sáng 7h30-11h30, Chiều 13h30-16h45"
+        },
+        {
+          "stt": 3,
+          "branch": "Bình Thuận",
+          "name": "PGD số 01 Phan Thiết - CN Bình Thuận",
+          "address": "Số 441 đường Trần Hưng Đạo, Phường Phan Thiết, Lâm Đồng",
+          "phone": "0252.3815800",
+          "telHref": "tel:02523815800",
+          "image": "https://i.ibb.co/s9XdWKRf/PGD1.jpg",
+          "mapsUrl": "https://maps.app.goo.gl/KRfCL5L4sJzzEDASA",
+          "hours": "Sáng 7h15-11h30, Chiều 13h30-16h30"
+        },
+        {
+          "stt": 4,
+          "branch": "Bình Thuận",
+          "name": "PGD số 2 Phan Thiết - CN Bình Thuận",
+          "address": "Số 24 đường Trần Phú, Phường Phan Thiết, Lâm Đồng",
+          "phone": "0252.3819380",
+          "telHref": "tel:02523819380",
+          "image": "https://i.ibb.co/TBxSTxKM/PGD2.jpg",
+          "mapsUrl": "https://maps.app.goo.gl/yKp2vg5g8xStLPnN8",
+          "hours": "Sáng 7h15-11h30, Chiều 13h30-16h30"
+        },
+        {
+          "stt": 5,
+          "branch": "Bình Thuận",
+          "name": "PGD Mũi Né - CN Bình Thuận",
+          "address": "Số 21 đường Chế Lan Viên, Phường Mũi Né, Lâm Đồng",
+          "phone": "0252.3848226",
+          "telHref": "tel:02523848226",
+          "image": "https://i.ibb.co/xtwttXhz/Mui-Ne.jpg",
+          "mapsUrl": "https://maps.app.goo.gl/FkiMQdkATWcSDNTy7",
+          "hours": "Sáng 7h45-11h30, Chiều 13h30-16h30"
+        },
+        {
+          "stt": 6,
+          "branch": "Bình Thuận",
+          "name": "PGD Hàm Thuận Nam - CN Bình Thuận",
+          "address": "Số 284 đường Trần Hưng Đạo, Xã Hàm Thuận Nam, Lâm Đồng",
+          "phone": "0252.3670745",
+          "telHref": "tel:02523670745",
+          "image": "https://i.ibb.co/BV2TZXpJ/Ham-Thuan-Nam.jpg",
+          "mapsUrl": "https://maps.app.goo.gl/ce1qfr41bTUq1S969",
+          "hours": "Sáng 7h45-11h30, Chiều 13h30-16h30"
+        },
+        {
+          "stt": 7,
+          "branch": "Bình Thuận",
+          "name": "PGD Hàm Tân - CN Bình Thuận",
+          "address": "Số 153N đường Lê Lợi, Phường Phước Hội, Lâm Đồng",
+          "phone": "0252.3842344",
+          "telHref": "tel:02523842344",
+          "image": "https://i.ibb.co/6J17cpXH/Ham-Tan.jpg",
+          "mapsUrl": "https://maps.app.goo.gl/qjhQHoVkuor8Gnn47",
+          "hours": "Sáng 7h30-11h30, Chiều 13h30-16h30"
+        }
+      ]
+    }
+  }
+}

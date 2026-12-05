@@ -1,0 +1,6 @@
+{
+  "name": "VietinBank Counter Hub",
+  "description": "Ứng dụng tương tác khách hàng tại quầy giao dịch VietinBank: giải đáp thắc mắc, tải iPay, mini game nhận quà, tính lãi tiền gửi, lịch trả nợ vay, sản phẩm nổi bật và tra cứu điểm giao dịch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
